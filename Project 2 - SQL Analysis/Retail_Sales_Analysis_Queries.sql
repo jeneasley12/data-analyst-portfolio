@@ -27,3 +27,12 @@ SELECT
 FROM Retail_Sales_Data
 GROUP BY Segment
 ORDER BY Total_Sales DESC;
+
+-- 12. Calculate overall profit margin
+
+SELECT
+    ROUND(
+        SUM(Profit) * 100.0 / SUM(Sales),
+        2
+    ) AS profit_margin_percent
+FROM Retail_Sales_Data;
