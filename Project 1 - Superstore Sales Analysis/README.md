@@ -34,3 +34,16 @@ The Consumer segment generated the highest sales.
 
 ## Conclusion
 This project demonstrates how sales data can be analyzed to identify business opportunities and support better decisions.
+## Dashboard Visualizations
+
+### Top 5 States by Sales
+![Top 5 States](Top_5_States_By_Sales.png)
+
+### Sales Performance by Year
+![Sales by Year](Sales_Performance_By_Year.png)
+
+### Sales by Product Category
+![Sales by Category](Sales_By_Product_Category.png)
+
+### Profit by Region
+![Profit by Region](Profit_By_Region.png)
