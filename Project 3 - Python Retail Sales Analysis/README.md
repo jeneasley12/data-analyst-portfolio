@@ -51,3 +51,5 @@ This project uses Python to analyze retail sales data, clean records, explore bu
 ## Conclusion
 
 This project demonstrates how Python can be used to clean, analyze, and visualize retail data to support data-driven business decisions.
+- Unique Orders: 5,009
+- Profit Margin: 12.47%
