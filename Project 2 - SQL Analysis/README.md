@@ -28,6 +28,9 @@ This project analyzes retail sales data using SQL and SQLite to identify sales t
 
 - Total Sales: $2,297,200.86
 - Total Profit: $286,397.02
+- Unique Orders: 5,009
+- Units Sold: 37,873
+- Profit Margin: 12.47%
 - Technology had the highest category sales at $836,154.03.
 - The West region had the highest regional sales at $725,457.82.
 - Consumer customers generated the highest segment sales at $1,161,401.34.
