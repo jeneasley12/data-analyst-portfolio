@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes retail sales data using SQL to uncover sales trends, customer purchasing patterns, and business performance.
+This project uses SQL to explore retail sales data and identify trends in sales, profit, product categories, regions, and customer segments.
 
 ## Tools Used
 
@@ -12,30 +12,38 @@ This project analyzes retail sales data using SQL to uncover sales trends, custo
 
 ## Project Objectives
 
-- Analyze total retail sales.
-- Identify top-selling products.
-- Examine customer purchasing behavior.
-- Analyze sales trends.
-- Calculate revenue and average order values.
-- Identify business performance trends.
+- Calculate total sales and total profit.
+- Analyze sales by product category.
+- Compare sales and profit across regions.
+- Examine customer segments.
+- Identify top-performing states.
+- Calculate the number of unique orders.
 
 ## SQL Skills Demonstrated
 
 - SELECT statements
-- WHERE filtering
+- Aggregate functions such as SUM and COUNT
 - GROUP BY
 - ORDER BY
-- Aggregate functions
-- JOIN operations
-- Subqueries
-- Data analysis
+- Filtering and sorting
+- Calculated fields
+- DISTINCT
+
+## Key Findings
+
+- Total sales: $2,297,200.86
+- Total profit: $286,397.02
+- Unique orders: 5,009
+- Units sold: 37,873
+- Profit margin: 12.47%
 
 ## Project Files
 
-- Retail_Sales_Analysis.db – SQL database
-- Retail_Sales_Analysis_Queries.sql – SQL queries
-- Retail_Sales_Analysis_Summary.txt – Analysis summary
+- `Retail_Sales_Analysis.db` – SQLite database file
+- `Retail_Sales_Analysis.db.sqbpro` – DB Browser project file
+- `Retail_Sales_Analysis_Queries.sql` – SQL queries used for analysis
+- `Retail_Sales_Analysis_Summary.txt.rtf` – Project summary
 
 ## Conclusion
 
-This project demonstrates how SQL can be used to explore retail sales data, identify meaningful patterns, and generate insights that support business decisions.
+This project demonstrates how SQL can be used to organize, explore, and analyze retail sales data to identify business trends and communicate useful findings.
